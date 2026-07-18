@@ -1,0 +1,14 @@
+#Virtual environment
+venv/
+
+#Python cache
+__pycache__/
+
+#Jupyter checkpoints
+.ipynb_checkpoints/
+
+#Environment variables
+.env
+
+#VS Code settings
+.vscode/
